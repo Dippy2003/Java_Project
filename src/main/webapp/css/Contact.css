@@ -1,0 +1,217 @@
+/* Global Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #f5f7fa;
+            font-size: 16px;
+             margin-top: 100px;
+        }
+
+        /* Container for the main content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px;
+        }
+
+        h2, h3 {
+            color: #f5f7fa;
+            text-align: center;
+        }
+
+        /* Contact Us Section */
+        .contact-us {
+            display: flex;
+            justify-content: space-between;
+            background-color: #027cff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Contact Information */
+        .contact-info {
+            flex: 1;
+            margin-right: 40px;
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .contact-info .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-info .contact-item span {
+            margin-right: 15px;
+            font-size: 18px;
+            color: #f5f7fa;
+        }
+
+        /* Form Section */
+        .form-section {
+            flex: 1;
+            background-color: #255382;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-section h3 {
+            font-size: 24px;
+            color: #f5f7fa;
+            margin-bottom: 20px;
+        }
+
+        .form-section input,
+        .form-section textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            background-color: #ffffff;
+            color: #f5f7fa;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .form-section input:focus,
+        .form-section textarea:focus {
+            border-color: #1e9bfc;
+            outline: none;
+        }
+
+        .form-section button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background-color: #1e9bfc;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-section button:hover {
+            background-color: #0e7bb2;
+        }
+
+       /* Get Help Section */
+        .get-help {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .get-help h3 {
+            font-size: 30px;
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .get-help p {
+            font-size: 18px;
+            color: #6b7280;
+            margin-bottom: 30px;
+        }
+
+        .get-help-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .help-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 48%;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: left;
+        }
+
+        .help-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .help-card strong {
+            font-size: 18px;
+            color: #2563eb;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .help-card p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Mobile-Responsive Adjustments */
+        @media (max-width: 768px) {
+            .help-card {
+                width: 100%;
+            }
+
+            .get-help h3 {
+                font-size: 24px;
+            }
+        }
+
+        /* Floating Action Button */
+        .fab-btn {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background-color: #1e9bfc;
+            color: white;
+            font-size: 20px;
+            border: none;
+            border-radius: 50%;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .fab-btn:hover {
+            background-color: #0e7bb2;
+            transform: scale(1.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-us {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .contact-info,
+            .form-section {
+                margin-bottom: 20px;
+            }
+
+            .form-section button {
+                width: 100%;
+            }
+        }

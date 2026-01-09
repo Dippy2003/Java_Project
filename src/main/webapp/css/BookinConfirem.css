@@ -1,0 +1,173 @@
+  
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .confirmation-container {
+            width: 100%;
+            max-width: 900px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            height: 75vh;
+        }
+        
+        .confirmation-left {
+            flex: 0 0 35%;
+            background: linear-gradient(135deg, #3a7bd5 0%, #00d2ff 100%);
+            color: white;
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .brand {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .confirmation-title {
+            margin-bottom: 15px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        
+        .confirmation-message {
+            font-size: 16px;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+        
+        .confirmation-right {
+            flex: 0 0 65%;
+            padding: 40px;
+            overflow-y: auto;
+        }
+        
+        .success-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .success-icon {
+            font-size: 42px;
+            color: #4caf50;
+            margin-right: 15px;
+        }
+        
+        .confirmation-details {
+            margin-bottom: 30px;
+        }
+        
+        .confirmation-details h2 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .detail-row {
+            display: flex;
+            margin-bottom: 15px;
+            padding: 10px 0;
+        }
+        
+        .detail-row:hover {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+        
+        .detail-label {
+            font-weight: 600;
+            width: 180px;
+            color: #777;
+        }
+        
+        .detail-value {
+            flex: 1;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .action-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .btn i {
+            margin-right: 8px;
+        }
+        
+        .btn-primary {
+            background-color: #3a7bd5;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2a6ac5;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(58, 123, 213, 0.3);
+        }
+        
+        .btn-secondary {
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e5e5e5;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .note {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #3a7bd5;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .confirmation-container {
+                flex-direction: column;
+                height: auto;
+            }
+            
+            .confirmation-left {
+                flex: 0 0 auto;
+                padding: 30px 20px;
+            }
+            
+            .confirmation-right {
+                flex: 0 0 auto;
+                padding: 30px 20px;
+            }
+        }

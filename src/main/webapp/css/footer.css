@@ -1,0 +1,210 @@
+/* Footer Styles */
+.footer {
+    background-color: #ffffff;
+    color: #ffffff;
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    padding: 0;
+    margin-top: 2rem;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  /* Company Info Styles */
+  .footer-heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #222;
+  }
+  
+  .company-description {
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #444;
+  }
+  
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+  
+  .contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.75rem;
+    color: #2563eb;
+  }
+  
+  .contact-item a, 
+  .contact-item p {
+    color: #444;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    margin: 0;
+  }
+  
+  .contact-item a:hover {
+    color: #2563eb;
+  }
+  
+  /* Footer Links Styles */
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0.75rem;
+  }
+  
+  .footer-links a {
+    color: #444;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+  }
+  
+  .footer-links a:hover {
+    color: #2563eb;
+    transform: translateX(3px);
+  }
+  
+  /* Social Icons Styles */
+  .social-icons {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  
+  .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(22, 163, 74, 0.3);
+  }
+  
+  /* Rating Platforms Styles */
+  .rating-platforms {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+  
+  .rating-platform {
+    display: block;
+    max-width: 180px;
+    transition: transform 0.2s ease;
+  }
+  
+  .rating-platform:hover {
+    transform: translateY(-2px);
+  }
+  
+  .rating-platform img {
+    width: 100%;
+    height: auto;
+  }
+  
+  /* Copyright Bar Styles */
+  .copyright-bar {
+    border-top: 1px solid #fffdfd;
+    padding: 1.5rem 2rem;
+  }
+  
+  .copyright-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+    color: #666;
+  }
+  
+  .developer-credit a {
+    color: #16a34a;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .developer-credit a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 1024px) {
+    .footer-container {
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem 3rem;
+    }
+    
+    .company-info {
+      grid-column: span 2;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    
+    .company-info {
+      grid-column: span 1;
+    }
+    
+    .copyright-container {
+      flex-direction: column;
+      gap: 0.75rem;
+      text-align: center;
+    }
+    
+    .social-column {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    
+    .rating-platforms {
+      flex-direction: row;
+      gap: 1.5rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .footer-container {
+      padding: 2rem 1.5rem;
+    }
+    
+    .copyright-bar {
+      padding: 1.25rem 1.5rem;
+    }
+    
+    .rating-platforms {
+      flex-direction: column;
+    }
+  }

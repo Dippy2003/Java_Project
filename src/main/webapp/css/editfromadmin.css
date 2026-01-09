@@ -1,0 +1,410 @@
+  :root {
+            --primary-color: #2a6dc9;
+            --secondary-color: #4CAF50;
+            --accent-color: #ff6b6b;
+            --dark-color: #333;
+            --light-color: #f9f9f9;
+            --border-radius: 8px;
+            --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Loading overlay */
+        #loadingOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.3s;
+        }
+        
+        #loadingOverlay.hidden {
+            opacity: 0;
+        }
+        
+        .loader {
+            display: flex;
+            align-items: center;
+        }
+        
+        .loader span {
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            margin: 0 5px;
+            animation: loader 1.5s infinite ease-in-out;
+        }
+        
+        .loader span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .loader span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+        
+        @keyframes loader {
+            0%, 100% { transform: scale(0.3); opacity: 0.2; }
+            50% { transform: scale(1.0); opacity: 1; }
+        }
+        
+        /* Navigation */
+        .nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            height: 70px;
+        }
+        
+        .nav-center {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            margin-right: 40px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+        
+        .auth-buttons {
+            display: flex;
+            align-items: center;
+        }
+        
+        .auth-btn {
+            display: flex;
+            align-items: center;
+            padding: 8px 16px;
+            border-radius: var(--border-radius);
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .signup-btn {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .signup-btn:hover {
+            background-color: #1a5cb0;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: -250px;
+            width: 250px;
+            height: 100%;
+            background-color: white;
+            box-shadow: var(--box-shadow);
+            z-index: 999;
+            transition: var(--transition);
+            padding-top: 60px;
+        }
+        
+        .sidebar.active {
+            left: 0;
+        }
+        
+        .close-sidebar-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark-color);
+        }
+        
+        .sidebar-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .sidebar-links li {
+            padding: 0;
+        }
+        
+        .sidebar-links a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: var(--dark-color);
+            transition: var(--transition);
+        }
+        
+        .sidebar-links a:hover {
+            background-color: #f0f0f0;
+            color: var(--primary-color);
+        }
+        
+        /* Edit User Container */
+        .page-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+        
+        .edit-user-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            overflow: hidden;
+        }
+        
+        .edit-user-header {
+            padding: 20px 30px;
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .edit-user-title {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        
+        .edit-user-subtitle {
+            margin-top: 5px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        .edit-form-container {
+            display: flex;
+            padding: 30px;
+        }
+        
+        .user-info-section {
+            flex: 1;
+            padding-right: 40px;
+        }
+        
+        .user-credentials-section {
+            flex: 1;
+            padding-left: 40px;
+            border-left: 1px solid #eee;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            color: var(--dark-color);
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .edit-form .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .edit-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #555;
+            font-size: 14px;
+        }
+        
+        .edit-form input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-size: 16px;
+            transition: var(--transition);
+            background-color: #f9f9f9;
+        }
+        
+        .edit-form input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(42, 109, 201, 0.1);
+            background-color: white;
+        }
+        
+        .input-icon {
+            position: absolute;
+            top: 43px;
+            left: 15px;
+            color: #888;
+        }
+        
+        .input-with-icon input {
+            padding-left: 40px;
+        }
+        
+        .readonly-field input {
+            background-color: #f0f0f0;
+            color: #666;
+            cursor: not-allowed;
+        }
+        
+        .password-note {
+            font-size: 12px;
+            color: #777;
+            margin-top: 5px;
+        }
+        
+        .form-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .form-actions button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        
+        .cancel-btn {
+            background-color: #f1f1f1;
+            color: #333;
+        }
+        
+        .cancel-btn:hover {
+            background-color: #e4e4e4;
+        }
+        
+        .save-btn {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .save-btn:hover {
+            background-color: #45a049;
+        }
+        
+        /* Success message animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .success-message {
+            display: none;
+            background-color: rgba(76, 175, 80, 0.1);
+            border-left: 4px solid var(--secondary-color);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            animation: fadeIn 0.3s ease forwards;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: #222;
+            color: white;
+            padding: 15px 0;
+            margin-top: auto;
+        }
+        
+        .copyright-bar {
+            background-color: #1a1a1a;
+            padding: 15px 0;
+        }
+        
+        .copyright-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 14px;
+            color: #999;
+        }
+        
+        /* Responsive */
+        @media screen and (max-width: 992px) {
+            .edit-form-container {
+                flex-direction: column;
+            }
+            
+            .user-info-section, .user-credentials-section {
+                padding: 0;
+                border: none;
+            }
+            
+            .user-credentials-section {
+                margin-top: 30px;
+                padding-top: 30px;
+                border-top: 1px solid #eee;
+            }
+        }
+        
+        @media screen and (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .nav-right {
+                margin-left: auto;
+            }
+        }

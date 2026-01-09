@@ -1,0 +1,243 @@
+/* General Body Styling */
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Heading Styling */
+h1, h2, h3 {
+  color: #222;
+  font-weight: 700;
+}
+
+h1.heading, h2.heading, h3.heading {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+h1.heading span {
+  color: var(--primary-color);
+  font-weight: 800;
+  font-size: 1.2em;
+}
+
+/* About Section Styling */
+.about {
+  padding: 5rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.about .heading {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.about .row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.about .image img {
+  max-width: 80%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.about .content {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #f4f4f4;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about .content h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.about .content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Services Section Styling */
+.services {
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+}
+
+.services .heading {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.box {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.7s forwards;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+}
+
+.box .image {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.box .image img {
+  width: 80%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.box .content h3 {
+  font-size: 1.75rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.box .content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  text-align: center;
+}
+
+.whoweare {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.whoweare li {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whoweare li::before {
+  content: '✓';
+  color: var(--primary-color);
+  font-size: 18px;
+}
+
+/* Vision Section Styling */
+.services#services {
+  background-color: #ffffff;
+}
+
+.services#services .content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  text-align: center;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.services#services .content b {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+/* Thank You Section Styling */
+.thankyou {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 3rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  font-style: italic;
+}
+
+.thankyou:hover {
+  transform: scale(1.05);
+  color: #333;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effects on images */
+.image img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .about .row {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .box-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .thankyou {
+    font-size: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .about .content {
+    padding: 1.5rem;
+  }
+
+  .box {
+    padding: 1.5rem;
+  }
+}
